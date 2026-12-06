@@ -1,11 +1,10 @@
-
 streamlit
 pandas
 numpy
 plotly
 openpyxl
 xlrd
-scikit-learn
+scikit-learn==1.7.1
 joblib
 shap
 matplotlib
