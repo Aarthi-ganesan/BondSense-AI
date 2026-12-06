@@ -1,6 +1,8 @@
 # BondSense AI
 ### AI-Powered Corporate Bond Liquidity & Intelligence Platform
 
+**[Live Demo](https://bondsense-ai-nesw.streamlit.app/) | [GitHub Repository](https://github.com/Aarthi-ganesan/BondSense-AI.git)**
+
 **BondSense AI** is an AI-powered corporate bond analytics and decision-support platform designed to analyse historical trading behaviour, estimate future trading activity, and provide explainable bond-level intelligence.
 
 The platform combines data engineering, feature engineering, rule-based liquidity scoring, machine learning, risk observations, and Explainable AI (XAI) through an interactive Streamlit dashboard.
